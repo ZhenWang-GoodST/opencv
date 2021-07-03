@@ -52,6 +52,7 @@
         "set": "cpp",
         "string": "cpp",
         "list": "cpp",
-        "thread": "cpp"
+        "thread": "cpp",
+        "valarray": "cpp"
     }
 }
