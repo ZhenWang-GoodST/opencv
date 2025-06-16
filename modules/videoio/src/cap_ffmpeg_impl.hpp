@@ -39,6 +39,9 @@
 // the use of this software, even if advised of the possibility of such damage.
 //
 //M*/
+#define AV_CODEC_FLAG_GLOBAL_HEADER (1 << 22)
+#define CODEC_FLAG_GLOBAL_HEADER AV_CODEC_FLAG_GLOBAL_HEADER
+#define AVFMT_RAWPICTURE 0x0020
 
 #include "cap_ffmpeg_api.hpp"
 #if !(defined(WIN32) || defined(_WIN32) || defined(WINCE))
